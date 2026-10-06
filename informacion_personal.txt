@@ -53,9 +53,6 @@ EXPERIENCIA LABORAL
 =====================================
 CERTIFICACIONES
 =====================================
-- IT Specialist - Python (INF-303) (Certiport / PearsonVUE)
-  Agosto 2026 · Exp. Agosto 2031
-
 - Cisco Certified Support Technician Cybersecurity (CCST Cybersecurity) (Cisco)
   Junio 2026 · Exp. Junio 2031
   Ver credencial: https://www.credly.com/badges/f2ab7e63-18ea-4f28-864b-0ac4bc4e0bdd/linked_in_profile
@@ -78,7 +75,7 @@ CERTIFICACIONES
 
 - Cisco Certified Support Technician Networking (CCST Networking) (Cisco)
   Marzo 2026 · Exp. Marzo 2031
-  Ver credencial: https://www.credly.com/badges/c030a226-c629-439b-a3b0-f3bf6365d210/linked_in_profile
+  Ver credencial: https://www.credly.com/badges/f4eb8a5f-c488-43fb-bf13-54b4d4d54dfd/linked_in_profile
 
 - IT Specialist - Networking (Pearson)
   Marzo 2026 · Exp. Marzo 2031
@@ -94,7 +91,7 @@ CERTIFICACIONES
 
 - Cisco Certified Support Technician IT Support (CCST IT Support) (Cisco)
   Marzo 2026 · Exp. Marzo 2031
-  Ver credencial: https://www.credly.com/badges/928d4a42-21d1-457f-a9bb-7d530c825f8d/linked_in_profile
+  Ver credencial: https://www.credly.com/badges/f4c3aac4-53b6-4770-81c6-969a7e0b153a/linked_in_profile
 
 - IT Specialist - Artificial Intelligence (Certiport, a Pearson VUE business)
   Diciembre 2025 · Exp. Diciembre 2030
