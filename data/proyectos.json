@@ -2,6 +2,7 @@
  "categorias": [
   "IA y agentes",
   "Automatización y sistemas",
+  "Juegos",
   "Infraestructura y ciberseguridad"
  ],
  "proyectos": [
@@ -26,6 +27,29 @@
    "repo": "https://github.com/pau-olive/jarvis-chats",
    "demo": null,
    "cover": "https://raw.githubusercontent.com/pau-olive/jarvis-chats/main/docs/cover.png",
+   "destacado": true,
+   "estado": "En producción",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "jarvis-control",
+   "titulo": "jarvis-control",
+   "resumen": "Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz.",
+   "descripcion": "La capa de control de un asistente que vive en un servidor de casa: enciende el PC solo cuando hace falta (Wake-on-LAN con respaldo Tuya seguro), lo maneja por OpenSSH, PowerShell y UI Automation, y habla por voz con wake word y verificación de locutor. Un router de peticiones resuelve las órdenes directas sin modelo y un router multi-modelo reparte el resto entre Groq, Gemini, OpenRouter y NVIDIA con relevo ante cuotas agotadas. Incluye autorreparación, vigías de mensajes sin respuesta, hub del móvil con solo stdlib y un modo demo con tests que funciona sin hardware.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Python",
+    "Bash",
+    "PowerShell",
+    "systemd",
+    "OpenSSH",
+    "Chrome CDP",
+    "sqlite-vec",
+    "LLM"
+   ],
+   "repo": "https://github.com/pau-olive/jarvis-control",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/jarvis-control/main/docs/cover.png",
    "destacado": true,
    "estado": "En producción",
    "fecha": "2026-11"
@@ -72,6 +96,25 @@
    "fecha": "2026-11"
   },
   {
+   "slug": "buscacorreos",
+   "titulo": "Buscacorreos",
+   "resumen": "Extensión de Chrome/Edge que encuentra el correo publicado de la persona o negocio que estás viendo.",
+   "descripcion": "Lee la bio del perfil, sigue el enlace hasta su web y revisa las páginas de contacto respetando robots.txt; clasifica cada correo por confianza (alta, media, baja) y nunca inventa direcciones. Apollo opcional con tope de créditos. Lógica pura probada con node --test y demo de extremo a extremo con Playwright cargando la extensión real.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "JavaScript",
+    "Chrome Manifest V3",
+    "Node.js",
+    "Playwright"
+   ],
+   "repo": "https://github.com/pau-olive/buscacorreos",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/buscacorreos/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-11"
+  },
+  {
    "slug": "panel-proyectos",
    "titulo": "Panel de proyectos",
    "resumen": "Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor.",
@@ -91,6 +134,28 @@
    "destacado": false,
    "estado": "Funcional",
    "fecha": "2026-10"
+  },
+  {
+   "slug": "moonlight-switch-gyro",
+   "titulo": "Moonlight-Switch Gyro",
+   "resumen": "Fork de Moonlight-Switch que envía al PC el giroscopio de cada mando de la Nintendo Switch, incluido un Joy-Con suelto.",
+   "descripcion": "Moonlight-Switch (de XITRIX, GPL-3.0) solo mandaba el movimiento del jugador 1. El cambio, en la capa de entrada de borealis (Apache 2.0), lee los sensores de seis ejes de cada mando con libnx bajo demanda, usa el mismo índice que los botones, gira 90 grados un Joy-Con suelto en horizontal y convierte la aceleración de G a m/s². Probado en una Switch real con dos Joy-Con sueltos contra Sunshine: cada jugador apunta con su propio mando.",
+   "categoria": "Juegos",
+   "stack": [
+    "C++17",
+    "libnx",
+    "borealis",
+    "moonlight-common-c",
+    "CMake",
+    "devkitPro",
+    "Docker"
+   ],
+   "repo": "https://github.com/pau-olive/moonlight-switch-gyro",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/moonlight-switch-gyro/gyro-por-jugador/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-12"
   },
   {
    "slug": "mongodb-distribuido",
