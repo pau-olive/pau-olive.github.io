@@ -191,6 +191,30 @@
    "fecha": "2026-12"
   },
   {
+   "slug": "codi-vermell",
+   "titulo": "Codi Vermell",
+   "resumen": "Juego 3D cooperativo de navegador en catalán: cuatro de guardia en un hospital aguantan cuatro noches de heridos, infectados y zombis.",
+   "descripcion": "Juego en primera persona con Three.js en el que cada cargo ve solo su parte de la información y tiene un objetivo privado; los cargos libres los juegan agentes y un LLM opcional escribe incidentes y evaluaciones que el motor valida, con texto local de reserva. Servidor Node sin dependencias y 353 pruebas automáticas. La demo de GitHub Pages ejecuta el mismo servidor empaquetado dentro del navegador.",
+   "categoria": "Juegos",
+   "stack": [
+    "JavaScript",
+    "Three.js",
+    "Node.js",
+    "WebGL",
+    "Web Audio",
+    "OpenRouter",
+    "Blender",
+    "Playwright",
+    "esbuild"
+   ],
+   "repo": "https://github.com/pau-olive/codi-vermell",
+   "demo": "https://pau-olive.github.io/codi-vermell/",
+   "cover": "https://raw.githubusercontent.com/pau-olive/codi-vermell/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Funcional",
+   "fecha": "2026-10"
+  },
+  {
    "slug": "estudia-mac",
    "titulo": "Estudia Mac",
    "resumen": "Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo.",
@@ -231,6 +255,26 @@
    "destacado": false,
    "estado": "Funcional",
    "fecha": "2026-12"
+  },
+  {
+   "slug": "urban-barber-app",
+   "titulo": "Urban Barber",
+   "resumen": "App móvil de reservas y panel de gestión para una barbería, con versión web y modo demo.",
+   "descripcion": "App Expo/React Native (Android, iOS y web) en la que los clientes reservan cita en cuatro pasos y los barberos llevan agenda, clientes y estadísticas desde un panel dentro de la misma app. Usa WooCommerce como backend de reservas (cada cita es un pedido con metadatos) y un backend de demo en memoria que imita sus rutas, de modo que la misma app se publica como demo web en GitHub Pages.",
+   "categoria": "Apps móviles",
+   "stack": [
+    "TypeScript",
+    "React Native",
+    "Expo",
+    "expo-router",
+    "WooCommerce"
+   ],
+   "repo": "https://github.com/pau-olive/urban-barber-app",
+   "demo": "https://pau-olive.github.io/urban-barber-app/",
+   "cover": "https://raw.githubusercontent.com/pau-olive/urban-barber-app/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-05"
   },
   {
    "slug": "altavoz-redes",
