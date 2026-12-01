@@ -1,11 +1,58 @@
 {
  "categorias": [
   "IA y agentes",
+  "Web y SaaS",
+  "Apps móviles",
   "Automatización y sistemas",
+  "Datos y vídeo",
   "Juegos",
   "Infraestructura y ciberseguridad"
  ],
  "proyectos": [
+  {
+   "slug": "eco-linea-ia",
+   "titulo": "Eco",
+   "resumen": "Asistente telefónico con IA que llama o contesta por una línea móvil real, conversa en español y cualifica el contacto.",
+   "descripcion": "Módem SIM7600 y Asterisk llevan el audio de la llamada por AudioSocket a un servidor que transcribe con faster-whisper, responde con un LLM en streaming y sintetiza frase a frase, con interrupciones, silencios y filtros de seguridad. Los modelos se eligieron midiendo latencia y error en CPU y GPU (unos 0,7 s por turno con 16 llamadas simultáneas). Incluye modo demo sin claves ni hardware, web de prueba y consola de la línea.",
+   "categoria": "IA y agentes",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "faster-whisper",
+    "Asterisk",
+    "SIM7600",
+    "Piper TTS",
+    "SQLite"
+   ],
+   "repo": "https://github.com/pau-olive/eco-linea-ia",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/eco-linea-ia/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Prototipo",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "faro-asistente-ia",
+   "titulo": "Faro",
+   "resumen": "Asistente de IA para un CRM inmobiliario que consulta la base de datos con los permisos de quien pregunta.",
+   "descripcion": "Chat con Claude Agent SDK y herramientas MCP propias sobre la base de datos del CRM, filtro de lenguaje natural a SQL con RAG BM25 que aprende de sus aciertos y permisos por rol que no dependen del modelo (RLS de Postgres, datos de terceros tapados en origen). Estuvo en producción en una empresa del sector inmobiliario; la versión pública está anonimizada e incluye un modo demo sin claves que usa las mismas herramientas.",
+   "categoria": "IA y agentes",
+   "stack": [
+    "Node.js",
+    "Claude Agent SDK",
+    "MCP",
+    "SQLite",
+    "Supabase",
+    "PostgreSQL",
+    "RAG"
+   ],
+   "repo": "https://github.com/pau-olive/faro-asistente-ia",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/faro-asistente-ia/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Funcional",
+   "fecha": "2026-12"
+  },
   {
    "slug": "jarvis-chats",
    "titulo": "Jarvis Chats",
@@ -32,6 +79,52 @@
    "fecha": "2026-11"
   },
   {
+   "slug": "open-profit",
+   "titulo": "Open Profit",
+   "resumen": "SaaS para vendedores de Amazon que encuentra productos rentables comparando tiendas online con 10 mercados de Amazon.",
+   "descripcion": "Backend FastAPI y PostgreSQL con emparejado de productos en dos fases (prefiltro de texto y modelo sentence-transformers), calculadoras FBA/FBM, estimación de ventas por BSR, contabilidad para vendedores y un panel de administración. El scraping lo hacen workers distribuidos en Docker o Windows que piden trabajo al servidor con recibos idempotentes. Incluye modo demo con datos inventados que se levanta con docker compose.",
+   "categoria": "Web y SaaS",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLAlchemy",
+    "Playwright",
+    "sentence-transformers",
+    "JavaScript",
+    "Docker"
+   ],
+   "repo": "https://github.com/pau-olive/open-profit",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/open-profit/main/docs/cover.png",
+   "destacado": true,
+   "estado": "En producción",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "teselia-plataforma-inmobiliaria",
+   "titulo": "Teselia",
+   "resumen": "Plataforma web de activos inmobiliarios y CRM de inversores, desarrollada para una empresa del sector (anonimizada).",
+   "descripcion": "Catálogo de inmuebles adjudicados, créditos hipotecarios, cesiones de remate y subastas con un motor de precio único que explica cada cifra, ficha con rentabilidad y cronología judicial, mapa y CRM con tablero por fases, próxima acción y afinidad inversor-activo. Lógica de dominio pura y testeada detrás de un puerto de datos con dos adaptadores: modo demo determinista y Supabase.",
+   "categoria": "Web y SaaS",
+   "stack": [
+    "TypeScript",
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Supabase",
+    "PostgreSQL",
+    "MapLibre",
+    "Vitest"
+   ],
+   "repo": "https://github.com/pau-olive/teselia-plataforma-inmobiliaria",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/teselia-plataforma-inmobiliaria/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Funcional",
+   "fecha": "2026-12"
+  },
+  {
    "slug": "jarvis-control",
    "titulo": "jarvis-control",
    "resumen": "Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz.",
@@ -55,6 +148,49 @@
    "fecha": "2026-11"
   },
   {
+   "slug": "kingstar-discover",
+   "titulo": "KingStar Discover",
+   "resumen": "App de escritorio y API REST que recorre tiendas online con un navegador real y convierte sus categorías en URLs y productos verificados.",
+   "descripcion": "Herramienta para dar de alta y mantener cientos de tiendas en un comparador de precios: plan de selectores, descubrimiento de paginación, script de extracción por tienda y verificación de cada listado. Lanza Chrome como proceso normal y lo controla por CDP con parches anti-detección para pasar Cloudflare, deduce el patrón de paginación a partir de las URLs visitadas y trae una biblioteca de más de 500 scrapers por dominio. Incluye un modo demo con una tienda local inventada que ejecuta los workers reales sin claves.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Python",
+    "PyQt6",
+    "Playwright",
+    "FastAPI",
+    "SQLite",
+    "httpx",
+    "BeautifulSoup"
+   ],
+   "repo": "https://github.com/pau-olive/kingstar-discover",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/kingstar-discover/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Funcional",
+   "fecha": "2026-10"
+  },
+  {
+   "slug": "mirador-datos-inmobiliarios",
+   "titulo": "Mirador",
+   "resumen": "Plataforma de datos inmobiliarios: conectores de portales, deduplicación entre portales y valoración por comparables.",
+   "descripcion": "Desarrollada para una empresa del sector inmobiliario (anonimizada). Un núcleo común de conectores con cliente HTTP educado, normalización a un modelo único, deduplicación por grafo de señales y retiradas seguras; encima, un motor de valoración por comparables con horquilla, nivel geográfico y testigos auditables. Incluye modo demo sin red con mercado sintético e informe HTML, y 344 pruebas.",
+   "categoria": "Datos y vídeo",
+   "stack": [
+    "Python",
+    "httpx",
+    "selectolax",
+    "PostgreSQL",
+    "PostgREST",
+    "pytest"
+   ],
+   "repo": "https://github.com/pau-olive/mirador-datos-inmobiliarios",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/mirador-datos-inmobiliarios/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Funcional",
+   "fecha": "2026-12"
+  },
+  {
    "slug": "estudia-mac",
    "titulo": "Estudia Mac",
    "resumen": "Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo.",
@@ -74,6 +210,27 @@
    "destacado": false,
    "estado": "Funcional",
    "fecha": "2026-11"
+  },
+  {
+   "slug": "teselia-equipo-app",
+   "titulo": "Teselia Equipo",
+   "resumen": "App móvil del equipo comercial de una empresa inmobiliaria (anonimizada): clientes, activos, agenda, tareas y llamadas con revisión por IA.",
+   "descripcion": "App Expo / React Native para Android e iPhone con módulos nativos en Kotlin y Swift: llama por la SIM, sigue el estado de la llamada, localiza y sube la grabación con una cola persistente y deja que el comercial revise lo que la IA extrae antes de guardarlo. Incluye trabajo de campo con guardado automático, push, soporte y actualizaciones sin tiendas, y un modo demo que sustituye al backend sin tocar las pantallas.",
+   "categoria": "Apps móviles",
+   "stack": [
+    "TypeScript",
+    "React Native",
+    "Expo",
+    "Kotlin",
+    "Swift",
+    "Supabase"
+   ],
+   "repo": "https://github.com/pau-olive/teselia-equipo-app",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/teselia-equipo-app/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-12"
   },
   {
    "slug": "altavoz-redes",
@@ -115,6 +272,26 @@
    "fecha": "2026-11"
   },
   {
+   "slug": "gestor-entregas-campus",
+   "titulo": "Gestor de entregas del campus",
+   "resumen": "CLI para estudiantes que ordena las actividades del curso por módulo, da de alta las tareas nuevas del campus Moodle y genera un panel con lo que vence.",
+   "descripcion": "Hecho durante el máster de FP en IA y Big Data: cada actividad declara sus ficheros con patrones y el gestor los busca en el buzón, en otro equipo por SSH y en las carpetas indicadas, se queda con la versión más nueva y monta un árbol por módulo (enunciado, entrega, apoyo) que sube a Google Drive con rclone. Las tareas nuevas del campus se dan de alta solas con su enunciado y adjuntos, y un panel HTML muestra las próximas entregas y los ficheros que faltan. Python sin dependencias, conector Moodle por API REST y modo demo con un curso inventado.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Python",
+    "Moodle API",
+    "HTML",
+    "rclone",
+    "Playwright"
+   ],
+   "repo": "https://github.com/pau-olive/gestor-entregas-campus",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/gestor-entregas-campus/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-12"
+  },
+  {
    "slug": "panel-proyectos",
    "titulo": "Panel de proyectos",
    "resumen": "Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor.",
@@ -134,6 +311,47 @@
    "destacado": false,
    "estado": "Funcional",
    "fecha": "2026-10"
+  },
+  {
+   "slug": "gamepulse-video",
+   "titulo": "GamePulse Video",
+   "resumen": "Vídeo explicativo de 17 minutos generado por código: escenas HTML animadas, voz sintética y render fotograma a fotograma.",
+   "descripcion": "Explica un análisis de Power BI sobre un videojuego ficticio en 39 escenas HTML con un motor de animación determinista (seek(t) pinta cualquier instante). La voz se sintetiza por frase con tiempos por palabra y las animaciones se anclan a ella; Chromium headless captura cada fotograma y ffmpeg lo codifica en trozos que se pueden repartir entre varias máquinas por SSH. Incluye visor web, modo sin voz y voz local sin red.",
+   "categoria": "Datos y vídeo",
+   "stack": [
+    "JavaScript",
+    "Python",
+    "Playwright",
+    "ffmpeg",
+    "edge-tts",
+    "NumPy"
+   ],
+   "repo": "https://github.com/pau-olive/gamepulse-video",
+   "demo": "https://pau-olive.github.io/gamepulse-video/",
+   "cover": "https://raw.githubusercontent.com/pau-olive/gamepulse-video/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "videos-didacticos-ia",
+   "titulo": "Vídeos didácticos de IA",
+   "resumen": "Quince vídeos de repaso de IA y Big Data escritos como código, con animaciones de Manim y voz en español generada por TTS.",
+   "descripcion": "Cada vídeo es un guion en Python donde las frases de la narración y las animaciones van juntas: una plantilla sobre Manim genera la voz con edge-tts, mide el audio y sincroniza las animaciones, con caché por frase para que reescribir un texto solo regenere ese audio. Cubre de Python desde cero a CNN, métricas de evaluación, Big Data y ética, con fichas de vocabulario y dibujos SVG a partir de emojis. Se renderiza con un comando en Docker, con modo sin voz y modo de comprobación sin dibujar.",
+   "categoria": "Datos y vídeo",
+   "stack": [
+    "Python",
+    "Manim",
+    "edge-tts",
+    "PyAV",
+    "Docker"
+   ],
+   "repo": "https://github.com/pau-olive/videos-didacticos-ia",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/videos-didacticos-ia/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-11"
   },
   {
    "slug": "moonlight-switch-gyro",
