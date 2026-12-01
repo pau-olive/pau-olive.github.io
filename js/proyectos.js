@@ -11,7 +11,7 @@
   }
 
   function tarjeta(p) {
-    var stack = (p.stack || []).slice(0, 5).map(function (s) { return '<span class="pf-tag">' + esc(s) + "</span>"; }).join("");
+    var stack = (p.stack || []).slice(0, 4).map(function (s) { return '<span class="pf-tag">' + esc(s) + "</span>"; }).join("");
     var enlaces = '<a class="pf-btn" href="' + esc(p.repo) + '" target="_blank" rel="noopener">Código</a>';
     if (p.demo) enlaces += '<a class="pf-btn pf-btn-sec" href="' + esc(p.demo) + '" target="_blank" rel="noopener">Demo</a>';
     var portada = p.cover
@@ -20,7 +20,7 @@
     return '<article class="pf-card' + (p.destacado ? " pf-dest" : "") + '" data-cat="' + esc(p.categoria) + '">' +
       portada +
       '<div class="pf-body">' +
-      '<div class="pf-meta"><span>' + esc(p.categoria) + "</span>" + (p.estado ? '<span class="pf-estado">' + esc(p.estado) + "</span>" : "") + "</div>" +
+      '<div class="pf-meta">' + (p.estado ? '<span class="pf-estado">' + esc(p.estado) + "</span><span>/</span>" : "") + "<span>" + esc(p.categoria) + "</span></div>" +
       "<h3>" + esc(p.titulo) + "</h3>" +
       "<p>" + esc(p.resumen || p.descripcion) + "</p>" +
       '<div class="pf-tags">' + stack + "</div>" +
@@ -34,6 +34,8 @@
       var lista = datos.proyectos || [];
       var cats = ["Todos"].concat(datos.categorias || []);
       grid.innerHTML = lista.map(tarjeta).join("");
+      var cuenta = document.getElementById("pf-cuenta");
+      if (cuenta) cuenta.textContent = lista.length + " proyectos públicos";
       filtros.innerHTML = cats.map(function (c, i) {
         var n = c === "Todos" ? lista.length : lista.filter(function (p) { return p.categoria === c; }).length;
         return '<button class="pf-filtro' + (i === 0 ? " activo" : "") + '" data-cat="' + esc(c) + '">' + esc(c) + " <small>" + n + "</small></button>";
