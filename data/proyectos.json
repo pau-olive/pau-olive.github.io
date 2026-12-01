@@ -126,7 +126,7 @@
   },
   {
    "slug": "jarvis-control",
-   "titulo": "jarvis-control",
+   "titulo": "Jarvis Control",
    "resumen": "Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz.",
    "descripcion": "La capa de control de un asistente que vive en un servidor de casa: enciende el PC solo cuando hace falta (Wake-on-LAN con respaldo Tuya seguro), lo maneja por OpenSSH, PowerShell y UI Automation, y habla por voz con wake word y verificación de locutor. Un router de peticiones resuelve las órdenes directas sin modelo y un router multi-modelo reparte el resto entre Groq, Gemini, OpenRouter y NVIDIA con relevo ante cuotas agotadas. Incluye autorreparación, vigías de mensajes sin respuesta, hub del móvil con solo stdlib y un modo demo con tests que funciona sin hardware.",
    "categoria": "Automatización y sistemas",
