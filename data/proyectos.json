@@ -237,6 +237,28 @@
    "fecha": "2026-10"
   },
   {
+   "slug": "cv-autopilot",
+   "titulo": "CV Autopilot",
+   "resumen": "Adapta el CV y la carta a cada oferta con IA sin inventar nada y genera PDF listos para ATS.",
+   "descripcion": "La IA solo elige y ordena por índices lo que ya está en el CV base, y un validador rechaza cualquier empresa, fecha, cifra o tecnología inventada. Genera CV y carta en PDF con tres plantillas y varios idiomas, revisa el PDF final con PyMuPDF (texto, páginas, píxeles, idioma) e incluye web FastAPI, API REST, CLI con registro de candidaturas y buscador de ofertas puntuadas. Funciona con cualquier API compatible con OpenAI o en modo demo sin claves.",
+   "categoria": "IA y agentes",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "Jinja2",
+    "WeasyPrint",
+    "PyMuPDF",
+    "SQLite",
+    "LLM"
+   ],
+   "repo": "https://github.com/pau-olive/cv-autopilot",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/cv-autopilot/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-11"
+  },
+  {
    "slug": "estudia-mac",
    "titulo": "Estudia Mac",
    "resumen": "Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo.",
