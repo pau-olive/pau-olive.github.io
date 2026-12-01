@@ -1,126 +1,44 @@
 <!DOCTYPE html>
-<html lang="es" class="no-js">
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
-  <title>Pau Olivé</title>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de proyectos técnicos de Pau Olivé">
+  <title>Proyectos · Pau Olivé</title>
+  <meta name="description" content="Proyectos de Pau Olivé: agentes de IA, productos SaaS, apps y sistemas en producción.">
   <meta name="author" content="Pau Olivé">
-
   <link rel="shortcut icon" href="P.png">
-  <link rel="stylesheet" href="css/normalize.css">
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/magnific-popup.css">
-  <link rel="stylesheet" href="css/owl.carousel.css">
-  <link rel="stylesheet" href="css/main.css">
-
-  <script src="js/modernizr.custom.js"></script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/proyectos.css">
 </head>
+<body>
+  <div class="fondo"><div class="f1"></div><div class="f2"></div><div class="rejilla"></div></div>
 
-<body class="page">
+  <header class="cab">
+    <a class="marca" href="index.html"><span class="logo">P</span>Pau Olivé</a>
+    <nav>
+      <a href="index.html">Sobre mí</a>
+      <a href="resume.html">Currículum</a>
+      <a class="activo" href="portfolio.html">Proyectos</a>
+      <a href="contact.html">Contacto</a>
+    </nav>
+  </header>
 
-<div class="lm-animated-bg"></div>
+  <main>
+    <section class="heroe">
+      <div class="chip"><span class="punto"></span><span id="pf-cuenta">Proyectos</span></div>
+      <h1>Cosas que he construido<br><span>con IA y que funcionan.</span></h1>
+      <p>Agentes que trabajan solos en un servidor, productos SaaS, apps publicadas y la infraestructura que los sostiene. Todo el código es público, arranca en local con un modo demo y no contiene datos sensibles. Los proyectos hechos para empresas están anonimizados.</p>
+    </section>
 
-<div class="page-scroll">
-<div id="page_container" class="page-container bg-move-effect" data-animation="transition-flip-in-right">
+    <div class="pf-filtros" id="pf-filtros"></div>
+    <div class="pf-grid" id="pf-grid"></div>
+  </main>
 
-<!-- Preloader -->
-<div class="preloader">
-  <div class="preloader-animation">
-    <div class="preloader-spinner"></div>
-  </div>
-</div>
+  <footer class="pie">
+    <span>Pau Olivé Moreno · Barcelona</span>
+    <span><a href="https://github.com/pau-olive" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/pauoliv%C3%A9/" target="_blank" rel="noopener">LinkedIn</a> · <a href="contact.html">Contacto</a></span>
+  </footer>
 
-
-<header id="site_header" class="header">
-  <div class="header-content clearfix">
-    <div class="text-logo">
-      <a href="index.html">
-        <div class="logo-symbol">P</div>
-        <div class="logo-text">Pau <span>Olivé</span></div>
-      </a>
-    </div>
-
-    <div class="site-nav mobile-menu-hide">
-      <ul class="leven-classic-menu site-main-menu">
-        <li class="menu-item"><a href="index.html">Sobre Mí</a></li>
-        <li class="menu-item"><a href="resume.html">Currículum</a></li>
-        <li class="menu-item current-menu-item"><a href="portfolio.html">Proyectos</a></li>
-        <li class="menu-item"><a href="contact.html">Contacto</a></li>
-      </ul>
-    </div>
-
-    <!-- Mobile Menu Toggle -->
-    <a class="menu-toggle mobile-visible">
-      <i class="fa fa-bars"></i>
-    </a>
-    <!-- Mobile Menu Toggle -->
-  </div>
-</header>
-
-<div id="main" class="site-main">
-<div class="single-page-content">
-<div class="content-area">
-
-<div class="page-title">
-  <h1>Proyectos</h1>
-  <div class="page-subtitle">
-    <h4>IA aplicada, productos y sistemas en producción</h4>
-  </div>
-</div>
-
-<div class="page-content site-content">
-
-<!-- PROYECTOS (se pintan desde data/proyectos.json) -->
-<link rel="stylesheet" href="css/proyectos.css">
-<div class="pf-intro">Todo el código es público, se puede arrancar en local con un modo demo y no contiene datos sensibles. Los proyectos hechos para empresas están anonimizados.</div>
-<div class="pf-filtros" id="pf-filtros"></div>
-<div class="pf-grid" id="pf-grid"></div>
-
-</div>
-</div>
-</div>
-</div>
-
-<footer class="site-footer clearfix">
-  <div class="footer-social">
-    <ul class="footer-social-links">
-      <li>
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=pauolivez@gmail.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Envíame un email">
-          <i class="fas fa-envelope"></i> Correo
-        </a>
-      </li>
-      <li>
-        <a href="https://www.linkedin.com/in/pauoliv%C3%A9/" target="_blank">
-          <i class="fab fa-linkedin"></i> LinkedIn
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/pau-olive" target="_blank">
-          <i class="fab fa-github"></i> GitHub
-        </a>
-      </li>
-    </ul>
-  </div>
-</footer>
-
-</div>
-</div>
-
-<!-- JS -->
-<script src="js/jquery-2.1.3.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/jquery.shuffle.min.js"></script>
-<script src="js/jquery.magnific-popup.min.js"></script>
-<script src="js/imagesloaded.pkgd.min.js"></script>
-<script src="js/validator.js"></script>
-<script src="js/main.js"></script>
-
-<script src="js/proyectos.js"></script>
-
+  <script src="js/proyectos.js"></script>
 </body>
 </html>
