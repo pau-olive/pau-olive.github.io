@@ -1,0 +1,246 @@
+{
+ "categorias": [
+  "IA y agentes",
+  "Automatización y sistemas",
+  "Infraestructura y ciberseguridad"
+ ],
+ "proyectos": [
+  {
+   "slug": "jarvis-chats",
+   "titulo": "Jarvis Chats",
+   "resumen": "App de chats con el aspecto de la app de Claude para hablar con agentes de IA que viven en un servidor propio, desde Android, Windows o el navegador.",
+   "descripcion": "Cada conversación es un proceso persistente en tmux que sobrevive a cierres y reinicios, con adaptadores para Claude Code (stream-json), Codex (JSON-RPC), OpenCode y OpenClaw (ACP). Incluye historial unificado con búsqueda de texto completo en SQLite FTS5, preguntas y permisos como botones, streaming por WebSocket, APK con actualización en caliente y app de Windows. La usa su autor a diario desde el móvil y dos PCs.",
+   "categoria": "IA y agentes",
+   "stack": [
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Vite",
+    "Zustand",
+    "SQLite FTS5",
+    "Capacitor",
+    "Electron",
+    "tmux",
+    "Claude Code"
+   ],
+   "repo": "https://github.com/pau-olive/jarvis-chats",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/jarvis-chats/main/docs/cover.png",
+   "destacado": true,
+   "estado": "En producción",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "estudia-mac",
+   "titulo": "Estudia Mac",
+   "resumen": "Asistente de estudio: un agente en el Mac captura las preguntas de práctica, una IA las resuelve y explica, y una web las muestra en directo.",
+   "descripcion": "Agente de macOS que detecta cambios de pantalla por zonas y envía capturas a un servidor FastAPI, donde Claude resuelve y explica cada pregunta apoyándose en los apuntes subidos (PDF, Word, Excel, fotos). Usa un proceso de Claude precargado en stream-json para responder en unos 3 segundos, y un lanzador en C para gestionar el permiso de Grabación de pantalla. Incluye modo práctica, vista móvil, instalación en un comando y modo demo sin IA.",
+   "categoria": "IA y agentes",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "SQLite",
+    "Claude",
+    "macOS",
+    "C"
+   ],
+   "repo": "https://github.com/pau-olive/estudia-mac",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/estudia-mac/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "altavoz-redes",
+   "titulo": "Altavoz",
+   "resumen": "Motor de DMs a seguidores de Instagram, respuestas a comentarios y publicación en TikTok con límites humanos y simulación por defecto.",
+   "descripcion": "Automatiza la atención de varias cuentas de marca: escribe a seguidores nuevos con variantes A/B y seguimientos, contesta comentarios con Claude y publica vídeos con la Content Posting API de TikTok. Lo interesante es la seguridad: cuatro llaves para enviar de verdad, kill switch, rampa de calentamiento y pausa automática ante bloqueos, con drivers intercambiables (navegador con sesión o Instagram simulado) y 36 tests sin red. Desarrollado para una empresa del sector inmobiliario (anonimizada).",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Python",
+    "Playwright",
+    "SQLite",
+    "Claude API",
+    "TikTok Content Posting API"
+   ],
+   "repo": "https://github.com/pau-olive/altavoz-redes",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/altavoz-redes/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-11"
+  },
+  {
+   "slug": "panel-proyectos",
+   "titulo": "Panel de proyectos",
+   "resumen": "Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor.",
+   "descripcion": "Una sola página que junta el planning por fases de cada proyecto, sus ingresos y gastos, y el estado real del servidor (contenedores Docker que escuchan de verdad, webs de Nginx Proxy Manager con su código HTTP). Python sin ninguna dependencia, un JSON como base de datos con escritura atómica y métricas propias por proyecto mediante cualquier comando que imprima JSON. Incluye modo demo y pruebas.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Docker",
+    "Nginx Proxy Manager"
+   ],
+   "repo": "https://github.com/pau-olive/panel-proyectos",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/panel-proyectos/main/docs/cover.png",
+   "destacado": false,
+   "estado": "Funcional",
+   "fecha": "2026-10"
+  },
+  {
+   "slug": "mongodb-distribuido",
+   "titulo": "MongoDB distribuido",
+   "resumen": "Replica Set con árbitro y clúster sharded para alta disponibilidad.",
+   "descripcion": "Replica Set con árbitro y clúster sharded para alta disponibilidad.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/mongodb-distribuido",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/mongodb-distribuido/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "correo-postfix-dovecot-listas-distribucion",
+   "titulo": "Correo con Postfix y Dovecot",
+   "resumen": "Dominios virtuales, listas de distribución y autenticación segura.",
+   "descripcion": "Dominios virtuales, listas de distribución y autenticación segura.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/correo-postfix-dovecot-listas-distribucion",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/correo-postfix-dovecot-listas-distribucion/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "configuracion-dns-bind",
+   "titulo": "DNS autoritativo con Bind9",
+   "resumen": "Zonas directa e inversa, registros A/CNAME/PTR y maestro-esclavo.",
+   "descripcion": "Zonas directa e inversa, registros A/CNAME/PTR y maestro-esclavo.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/configuracion-dns-bind",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/configuracion-dns-bind/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "dhcp-relay-multi-segmento",
+   "titulo": "DHCP con relay multisegmento",
+   "resumen": "Linux y Windows, pools, NAT y enrutamiento entre segmentos.",
+   "descripcion": "Linux y Windows, pools, NAT y enrutamiento entre segmentos.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/dhcp-relay-multi-segmento",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/dhcp-relay-multi-segmento/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "ftp-vsftpd-xinetd",
+   "titulo": "FTP y TFTP seguros",
+   "resumen": "vsftpd con chroot y FTPS, TFTP con xinetd.",
+   "descripcion": "vsftpd con chroot y FTPS, TFTP con xinetd.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/ftp-vsftpd-xinetd",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/ftp-vsftpd-xinetd/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "ssh-hardening-seguridad",
+   "titulo": "Hardening de SSH",
+   "resumen": "Contramedidas contra fuerza bruta: fail2ban, claves y puerto.",
+   "descripcion": "Contramedidas contra fuerza bruta: fail2ban, claves y puerto.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/ssh-hardening-seguridad",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/ssh-hardening-seguridad/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "ftp-hardening-seguridad",
+   "titulo": "Hardening de FTP",
+   "resumen": "Análisis de vulnerabilidades y bastionado del servicio FTP.",
+   "descripcion": "Análisis de vulnerabilidades y bastionado del servicio FTP.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/ftp-hardening-seguridad",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/ftp-hardening-seguridad/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "wireshark-network-auditing",
+   "titulo": "Auditoría de red con Wireshark",
+   "resumen": "DHCP, DNS e intercepción de login HTTP.",
+   "descripcion": "DHCP, DNS e intercepción de login HTTP.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/wireshark-network-auditing",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/wireshark-network-auditing/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "Actividad-Metasploit",
+   "titulo": "Pentesting con Metasploit",
+   "resumen": "Explotación controlada en laboratorio.",
+   "descripcion": "Explotación controlada en laboratorio.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/Actividad-Metasploit",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/Actividad-Metasploit/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  },
+  {
+   "slug": "clonacion-clonezilla",
+   "titulo": "Clonación con Clonezilla",
+   "resumen": "Clonado por USB y por red con DHCP multicast.",
+   "descripcion": "Clonado por USB y por red con DHCP multicast.",
+   "categoria": "Infraestructura y ciberseguridad",
+   "stack": [
+    "Linux"
+   ],
+   "repo": "https://github.com/pau-olive/clonacion-clonezilla",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/clonacion-clonezilla/main/cover.png",
+   "destacado": false,
+   "estado": "Documentado"
+  }
+ ]
+}

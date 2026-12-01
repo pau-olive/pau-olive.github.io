@@ -64,17 +64,19 @@
 <div class="content-area">
 
 <div class="page-title">
-  <h1>Portfolio</h1>
+  <h1>Proyectos</h1>
   <div class="page-subtitle">
-    <h4>Proyectos técnicos reales</h4>
+    <h4>IA aplicada, productos y sistemas en producción</h4>
   </div>
 </div>
 
 <div class="page-content site-content">
 
-<!-- CONTENEDOR PORTFOLIO -->
-<div class="portfolio-grid two-columns shuffle" id="portfolio-grid">
-</div>
+<!-- PROYECTOS (se pintan desde data/proyectos.json) -->
+<link rel="stylesheet" href="css/proyectos.css">
+<div class="pf-intro">Todo el código es público, se puede arrancar en local con un modo demo y no contiene datos sensibles. Los proyectos hechos para empresas están anonimizados.</div>
+<div class="pf-filtros" id="pf-filtros"></div>
+<div class="pf-grid" id="pf-grid"></div>
 
 </div>
 </div>
@@ -118,53 +120,7 @@
 <script src="js/validator.js"></script>
 <script src="js/main.js"></script>
 
-<!-- GITHUB AUTO PORTFOLIO -->
-<script>
-const username = "pau-olive";
-const grid = document.getElementById("portfolio-grid");
-
-// ⛔ repos que NO se muestran
-const hiddenRepos = [
-  "pau-olive",
-  "pau-olive.github.io"
-];
-fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`)
-  .then(res => res.json())
-  .then(repos => {
-
-    repos.forEach(repo => {
-      if (repo.private) return;
-      if (hiddenRepos.includes(repo.name)) return;
-
-      const img = `https://raw.githubusercontent.com/${username}/${repo.name}/main/cover.png`;
-
-      const figure = document.createElement("figure");
-      figure.className = "item standard";
-
-      figure.innerHTML = `
-        <div class="portfolio-item-img">
-          <img src="${img}" alt="${repo.name}"
-               onerror="this.src='img/default-project.png'">
-          <a href="${repo.html_url}" target="_blank"></a>
-        </div>
-        <i class="fab fa-github"></i>
-        <h4 class="name">${repo.name.replace(/-/g, " ")}</h4>
-        <span class="category">
-          ${repo.description || "Proyecto técnico"}
-        </span>
-      `;
-
-      grid.appendChild(figure);
-    });
-
-    imagesLoaded(grid, function () {
-      new Shuffle(grid, {
-        itemSelector: '.item'
-      });
-    });
-  })
-  .catch(err => console.error("GitHub API error:", err));
-</script>
+<script src="js/proyectos.js"></script>
 
 </body>
 </html>
