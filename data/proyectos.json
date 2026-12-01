@@ -125,6 +125,28 @@
    "fecha": "2026-12"
   },
   {
+   "slug": "moodi",
+   "titulo": "moodi",
+   "resumen": "App social para compartir tu mood con la gente que tienes cerca, publicada en App Store y Google Play.",
+   "descripcion": "App Flutter (Android, iOS y web) sobre Firebase: eliges un mood y ves quién está igual a menos de 500 m, en lista o en mapa, y el contacto solo se abre si la otra persona acepta. Incluye historias con música y filtros AR, chat con notas de voz, grupos, moderación y dos mundos estancos por edad, con unas 1.900 líneas de reglas de Firestore, unas 150 Cloud Functions y 202 tests. Arranca en local con el Emulator Suite y una siembra idempotente de datos de ejemplo.",
+   "categoria": "Apps móviles",
+   "stack": [
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "Cloud Firestore",
+    "Cloud Functions",
+    "Node.js",
+    "Riverpod"
+   ],
+   "repo": "https://github.com/pau-olive/moodi",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/moodi/main/docs/cover.png",
+   "destacado": true,
+   "estado": "En producción",
+   "fecha": "2026-11"
+  },
+  {
    "slug": "jarvis-control",
    "titulo": "Jarvis Control",
    "resumen": "Asistente personal autoalojado: un servidor Debian que controla PCs Windows, portátil y móvil, con router multi-modelo de IA y voz.",
