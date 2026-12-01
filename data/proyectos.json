@@ -191,6 +191,28 @@
    "fecha": "2026-12"
   },
   {
+   "slug": "segundea",
+   "titulo": "Segundea",
+   "resumen": "Radar del mercado de segunda mano que tasa por ventas reales, ordena oportunidades por beneficio neto y negocia en borrador.",
+   "descripcion": "Tubería de procesos en Python sobre PostgreSQL: radar de anuncios con limitador compartido, normalización a ficha de producto y grado de estado, precios por ventas inferidas con curva de tiempo de venta, oportunidades con costes, IVA REBU y riesgo, y un negociador que solo redacta borradores. API FastAPI y web React; modo demo con más de 500 anuncios inventados y más de 600 pruebas.",
+   "categoria": "Datos y vídeo",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Docker"
+   ],
+   "repo": "https://github.com/pau-olive/segundea",
+   "demo": "https://pau-olive.github.io/segundea/",
+   "cover": "https://raw.githubusercontent.com/pau-olive/segundea/main/docs/cover.png",
+   "destacado": true,
+   "estado": "Funcional",
+   "fecha": "2026-11"
+  },
+  {
    "slug": "codi-vermell",
    "titulo": "Codi Vermell",
    "resumen": "Juego 3D cooperativo de navegador en catalán: cuatro de guardia en un hospital aguantan cuatro noches de heridos, infectados y zombis.",
@@ -336,6 +358,27 @@
    "fecha": "2026-12"
   },
   {
+   "slug": "homelab-scripts",
+   "titulo": "Homelab scripts",
+   "resumen": "Scripts de administración de un servidor de casa: DNS dinámico, Oracle Cloud, Minecraft, backups, Syncthing, Jellyfin con GPU remota y Windows clonados.",
+   "descripcion": "Colección de herramientas que resuelven problemas reales del homelab: DNS dinámico con la API de IONOS, reintentos de la instancia ARM gratuita de Oracle Cloud con aviso por Telegram, control de Crafty y autoapagado de Minecraft por RCON, instantáneas con rsync y enlaces duros, y un selector que manda la transcodificación de Jellyfin a la GPU NVIDIA de otro PC con rffmpeg cuando está disponible. Para Windows 11 clonados con el mismo SID incluye una carpeta compartida por SSHFS y un Sysprep automatizado que conserva usuarios y programas. Configuración fuera del código, modo en seco y pruebas contra servicios simulados.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Bash",
+    "Python",
+    "PowerShell",
+    "rsync",
+    "Docker",
+    "systemd"
+   ],
+   "repo": "https://github.com/pau-olive/homelab-scripts",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/homelab-scripts/main/docs/cover.png",
+   "destacado": false,
+   "estado": "En producción",
+   "fecha": "2026-12"
+  },
+  {
    "slug": "panel-proyectos",
    "titulo": "Panel de proyectos",
    "resumen": "Panel web autoalojado para seguir varios proyectos personales: planning, facturación y estado del servidor.",
@@ -355,6 +398,27 @@
    "destacado": false,
    "estado": "Funcional",
    "fecha": "2026-10"
+  },
+  {
+   "slug": "switch-homelab",
+   "titulo": "Switch homelab",
+   "resumen": "Servidor de casa para la Nintendo Switch: instalación por red con login, juego online por LAN emulada y diagnóstico de un cuelgue de Vulkan.",
+   "descripcion": "Configuración Docker y scripts propios alrededor de la Switch: Nut (blawar/nut) con un parche de autenticación HTTP Basic por variables de entorno, un índice JSON de nginx para el instalador DBI, el cliente switch-lan-play con el binario oficial verificado por SHA-256 y un instalador de ldn_mitm que elige la build según la versión de Atmosphère leída en la SD. Incluye el diagnóstico de un bloqueo de GPU en mkw-recomp con NVIDIA: se cruzaron los logs del juego con los eventos nvlddmkm de Windows hasta aislar la graphics pipeline library como disparador, con dos parches. No incluye juegos, claves ni binarios de terceros.",
+   "categoria": "Automatización y sistemas",
+   "stack": [
+    "Docker Compose",
+    "Bash",
+    "nginx",
+    "Python",
+    "PowerShell",
+    "Vulkan"
+   ],
+   "repo": "https://github.com/pau-olive/switch-homelab",
+   "demo": null,
+   "cover": "https://raw.githubusercontent.com/pau-olive/switch-homelab/main/docs/cover.png",
+   "destacado": false,
+   "estado": "En producción",
+   "fecha": "2026-11"
   },
   {
    "slug": "gamepulse-video",
@@ -430,7 +494,7 @@
    ],
    "repo": "https://github.com/pau-olive/mongodb-distribuido",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/mongodb-distribuido/main/cover.png",
+   "cover": "img/covers/mongodb-distribuido.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -445,7 +509,7 @@
    ],
    "repo": "https://github.com/pau-olive/correo-postfix-dovecot-listas-distribucion",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/correo-postfix-dovecot-listas-distribucion/main/cover.png",
+   "cover": "img/covers/correo-postfix-dovecot-listas-distribucion.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -460,7 +524,7 @@
    ],
    "repo": "https://github.com/pau-olive/configuracion-dns-bind",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/configuracion-dns-bind/main/cover.png",
+   "cover": "img/covers/configuracion-dns-bind.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -475,7 +539,7 @@
    ],
    "repo": "https://github.com/pau-olive/dhcp-relay-multi-segmento",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/dhcp-relay-multi-segmento/main/cover.png",
+   "cover": "img/covers/dhcp-relay-multi-segmento.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -490,7 +554,7 @@
    ],
    "repo": "https://github.com/pau-olive/ftp-vsftpd-xinetd",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/ftp-vsftpd-xinetd/main/cover.png",
+   "cover": "img/covers/ftp-vsftpd-xinetd.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -505,7 +569,7 @@
    ],
    "repo": "https://github.com/pau-olive/ssh-hardening-seguridad",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/ssh-hardening-seguridad/main/cover.png",
+   "cover": "img/covers/ssh-hardening-seguridad.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -520,7 +584,7 @@
    ],
    "repo": "https://github.com/pau-olive/ftp-hardening-seguridad",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/ftp-hardening-seguridad/main/cover.png",
+   "cover": "img/covers/ftp-hardening-seguridad.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -535,7 +599,7 @@
    ],
    "repo": "https://github.com/pau-olive/wireshark-network-auditing",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/wireshark-network-auditing/main/cover.png",
+   "cover": "img/covers/wireshark-network-auditing.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -550,7 +614,7 @@
    ],
    "repo": "https://github.com/pau-olive/Actividad-Metasploit",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/Actividad-Metasploit/main/cover.png",
+   "cover": "img/covers/Actividad-Metasploit.png",
    "destacado": false,
    "estado": "Documentado"
   },
@@ -565,7 +629,7 @@
    ],
    "repo": "https://github.com/pau-olive/clonacion-clonezilla",
    "demo": null,
-   "cover": "https://raw.githubusercontent.com/pau-olive/clonacion-clonezilla/main/cover.png",
+   "cover": "img/covers/clonacion-clonezilla.png",
    "destacado": false,
    "estado": "Documentado"
   }
